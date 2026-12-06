@@ -1,5 +1,9 @@
 # Aurora Hotels Customer Intelligence
 
+> Platform vision, goals, KPIs, and personas are defined in
+> [aurora-governance](../aurora-governance). This repo implements the
+> runtime plane.
+
 Aurora is a fictional enterprise Marketing showcase for customer intelligence
 that works **alongside**, rather than replacing, Adobe, Salesforce, Tealium,
 Segment, or another CDP. The local simulator is a licence-free implementation

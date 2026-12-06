@@ -14,7 +14,8 @@ jobs:
           distribution: temurin
           java-version: "21"
           cache: maven
-      - run: mvn -B verify
+      # Newer runner Docker engines reject the docker-java default API (1.32).
+      - run: mvn -B verify -Dapi.version=1.44
 
   frontend:
     runs-on: ubuntu-latest
